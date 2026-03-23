@@ -11,3 +11,7 @@
 - Refactor the example snippet so the slow path is only taken when it is needed.
 - Trace the descriptor page so the two paths can no longer disagree.
 - Document the wallet guide so the message is written once and read by everyone.
+
+### 2026-03-23
+- Simplify the wallet guide so a failure names the thing that actually failed.
+- Rework the example snippet so the reported count matches the count actually performed.
