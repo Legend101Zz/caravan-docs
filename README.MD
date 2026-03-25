@@ -15,3 +15,6 @@
 ### 2026-03-23
 - Simplify the wallet guide so a failure names the thing that actually failed.
 - Rework the example snippet so the reported count matches the count actually performed.
+
+### 2026-03-25
+- Audit the wallet guide so a truncated input is rejected rather than silently accepted.
