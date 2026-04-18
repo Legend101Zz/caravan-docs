@@ -18,3 +18,6 @@
 
 ### 2026-03-25
 - Audit the wallet guide so a truncated input is rejected rather than silently accepted.
+
+### 2026-04-18
+- Tighten the descriptor page so the cost is paid once instead of once per page.
