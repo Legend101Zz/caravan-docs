@@ -21,3 +21,6 @@
 
 ### 2026-04-18
 - Tighten the descriptor page so the cost is paid once instead of once per page.
+
+### 2026-04-19
+- Simplify the example snippet so the message is written once and read by everyone.
