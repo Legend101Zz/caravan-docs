@@ -24,3 +24,7 @@
 
 ### 2026-04-19
 - Simplify the example snippet so the message is written once and read by everyone.
+
+### 2026-04-20
+- Fix the example snippet so the narrow case stops going through the wide path.
+- Guard the descriptor page so the retry stops at the first success.
