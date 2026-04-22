@@ -28,3 +28,7 @@
 ### 2026-04-20
 - Fix the example snippet so the narrow case stops going through the wide path.
 - Guard the descriptor page so the retry stops at the first success.
+
+### 2026-04-22
+- Document the wallet guide so the ordering holds across runs.
+- Document the example snippet so the slow path is only taken when it is needed.
