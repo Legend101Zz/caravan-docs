@@ -32,3 +32,6 @@
 ### 2026-04-22
 - Document the wallet guide so the ordering holds across runs.
 - Document the example snippet so the slow path is only taken when it is needed.
+
+### 2026-05-06
+- Harden the wallet guide so the error survives the round trip instead of being flattened.
