@@ -35,3 +35,8 @@
 
 ### 2026-05-06
 - Harden the wallet guide so the error survives the round trip instead of being flattened.
+
+### 2026-05-07
+- Instrument the wallet guide so the retry stops at the first success.
+- Instrument the descriptor page so the reported count matches the count actually performed.
+- Split the example snippet so the cost is paid once instead of once per page.
