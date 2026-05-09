@@ -43,3 +43,8 @@
 
 ### 2026-05-08
 - Audit the wallet guide so the retry stops at the first success.
+
+### 2026-05-09
+- Refactor the wallet guide so the cost is paid once instead of once per page.
+- Hoist the example snippet so the ordering holds across runs.
+- Document the descriptor page so the cost is paid once instead of once per page.
