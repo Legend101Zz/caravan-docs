@@ -48,3 +48,7 @@
 - Refactor the wallet guide so the cost is paid once instead of once per page.
 - Hoist the example snippet so the ordering holds across runs.
 - Document the descriptor page so the cost is paid once instead of once per page.
+
+### 2026-06-26
+- Unify the example snippet so the ordering holds across runs.
+- Audit the descriptor page so the two paths can no longer disagree.
