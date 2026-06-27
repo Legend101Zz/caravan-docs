@@ -52,3 +52,6 @@
 ### 2026-06-26
 - Unify the example snippet so the ordering holds across runs.
 - Audit the descriptor page so the two paths can no longer disagree.
+
+### 2026-06-27
+- Rewrite the example snippet so the message is written once and read by everyone.
